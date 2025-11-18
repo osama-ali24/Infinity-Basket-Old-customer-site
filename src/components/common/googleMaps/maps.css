@@ -1,0 +1,76 @@
+.mapSearch {
+  position: absolute;
+  top: 1vh;
+  left: 2vh;
+  width: 90%;
+  color: black;
+  /* transform: translateX(-50%); */
+  z-index: 10;
+  border-radius: 30px;
+  border: 1px solid lightgray;
+  padding: 8px 15px;
+}
+
+.useThisLoc {
+  position: absolute;
+  top: 44vh;
+  /* width: 50%; */
+  /* right: 4vh !important; */
+  background-color: #e89828;
+  color: white;
+  border: 1px solid #e89828;
+  border-radius: 5px;
+  padding-top: 1%;
+  padding-bottom: 1%;
+}
+.show {
+  display: block !important;
+}
+.hide {
+  display: none !important;
+}
+.popover {
+  background-color: white;
+  /* padding-right: 30px; */
+  margin-left: 5px;
+  border-radius: 10px !important;
+  font-family: "DMSans-Regular";
+}
+
+.mapSearch input {
+  border-radius: 30px;
+  border: 1px solid lightgray;
+  padding: 8px 15px;
+  width: 20vh;
+}
+
+.locate {
+  position: absolute;
+  left: 91%;
+  bottom: 30%;
+  background: none;
+  border: none;
+  z-index: 10;
+}
+.locate img {
+  width: 30px;
+  background-color: white;
+  border-radius: 30px;
+  cursor: pointer;
+}
+.mapdiv {
+  position: relative;
+}
+
+.list {
+  letter-spacing: 1px;
+  font-family: "DMSans-Regular";
+}
+.list:hover {
+  background-color: #e89828 !important;
+  color: white;
+}
+.btn-link:hover {
+  
+  text-decoration: none !important;
+}

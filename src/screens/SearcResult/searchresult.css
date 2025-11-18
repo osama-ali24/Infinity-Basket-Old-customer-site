@@ -1,0 +1,128 @@
+.search-box {
+  display: flex;
+  justify-content: center;
+  font-family: 'DMSans-Regular';
+}
+.outer-box {
+  /* height:90px; */
+  border: 1px solid #e2e2e2;
+  /* background: #F9F9F9 0% 0% no-repeat padding-box; */
+  border-radius: 100px;
+  padding: 10px;
+  /* align-self: center; */
+}
+.search-input {
+  border: 1px solid #e1e1e1;
+  background: #f9f9f9 0% 0% no-repeat padding-box !important;
+  width: 100% !important;
+  height: 55px;
+  border-radius: 50px;
+  padding: 15px;
+}
+@media screen and (max-width: 700px) {
+  .search-input {
+    border: 1px solid #e1e1e1;
+    background: #f9f9f9 0% 0% no-repeat padding-box !important;
+    width: 100% !important;
+    height: 40px;
+    border-radius: 50px;
+    padding: 15px;
+  }
+  .search-btn {
+    color: white;
+    border-radius: 32px;
+    width: 100% !important;
+    height: 40px !important;
+  }
+}
+.search-input:invalid {
+  border: 1px solid red;
+}
+.search-btn {
+  color: white;
+  border-radius: 32px;
+  width: 100%;
+  height: 55px;
+  /* margin: 15px 10px; */
+}
+.rating-txt {
+  color: #646464;
+  font-size: 12px;
+  font-family: 'DMSans-Bold';
+}
+.position {
+  font-size: 13px;
+  font-family: 'DMSans-Regular';
+  position: absolute;
+  right: 0px;
+  background: #e89828;
+  padding: 5px;
+  color: white;
+  border-radius: 2px 0px 0px 2px;
+}
+.heading {
+  color: #303030;
+}
+.search-card {
+  border-radius: 6px !important;
+  cursor: pointer;
+  transition: 0.2s;
+  font-family: 'DMSans-Regular';
+  height: 320px;
+}
+.search-card:hover {
+  transform: translateY(-10px);
+  -webkit-box-shadow: -2px 1px 18px -5px rgba(107, 105, 107, 1);
+  -moz-box-shadow: -2px 1px 18px -5px rgba(107, 105, 107, 1);
+  box-shadow: -2px 1px 18px -5px rgba(107, 105, 107, 1);
+}
+.card-img-top {
+  height: 185px;
+  /* object-fit: contain; */
+  object-fit: cover;
+}
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .card-img-top {
+    height: 185px;
+    /* object-fit: contain; */
+    object-fit: contain;
+  }
+  .oneimage {
+    padding-top: 12px !important;
+  }
+  .oneimagetext {
+    padding-top: 33px;
+  }
+  .twotext {
+    padding-bottom: 13px;
+  }
+}
+.line-clamp {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical horizontal;
+  overflow: hidden;
+}
+#viewall {
+  color: #e89828;
+  font-family: 'DMSans-Medium';
+  font-size: 12px;
+}
+
+#myDiv {
+  height: 400px;
+  width: 100%;
+  background-color: #303030;
+}
+
+#myDiv img {
+  max-width: 100%;
+  max-height: 100%;
+  margin: auto;
+  display: block;
+  object-fit: cover !important;
+}
+
+.lm:hover {
+  cursor: pointer;
+}

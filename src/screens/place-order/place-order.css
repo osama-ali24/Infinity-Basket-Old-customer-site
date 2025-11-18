@@ -1,0 +1,18 @@
+.vl {
+  width: 3%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e1e1e1;
+}
+.title {
+  font-family: "DMSans-Bold";
+  font-size: 24px;
+  color: #303030;
+}
+.path-cat {
+  font-family: "DMSans-Regular";
+  color: #979797;
+  font-size: 12px;
+}

@@ -1,0 +1,11 @@
+<svg id="icon_mastercard" xmlns="http://www.w3.org/2000/svg" width="46.979" height="38.534" viewBox="0 0 46.979 38.534">
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="Rectangle_10" data-name="Rectangle 10" width="46.979" height="38.534" fill="none"/>
+    <g id="_Group_" data-name="&lt;Group&gt;" transform="translate(4.85 4.849)">
+      <rect id="Rectangle_11" data-name="Rectangle 11" width="10.081" height="18.116" transform="translate(13.599 2.464)" fill="#ff5f00"/>
+      <path id="_Path_" data-name="&lt;Path&gt;" d="M29.395,26.677a11.5,11.5,0,0,1,4.4-9.06,11.521,11.521,0,1,0,0,18.116,11.5,11.5,0,0,1-4.4-9.057Z" transform="translate(-15.155 -15.153)" fill="#eb001b"/>
+      <path id="Path_11" data-name="Path 11" d="M92.041,26.674A11.521,11.521,0,0,1,73.4,35.731a11.521,11.521,0,0,0,0-18.116,11.521,11.521,0,0,1,18.641,9.057Z" transform="translate(-54.76 -15.151)" fill="#f79e1b"/>
+      <path id="Path_12" data-name="Path 12" d="M127.72,72.508v-.371h.15V72.06h-.381v.077h.163v.371Zm.739,0V72.06h-.115l-.134.32-.134-.32h-.1v.448h.083v-.336l.125.291h.086l.125-.291v.339Z" transform="translate(-91.54 -53.848)" fill="#f79e1b"/>
+    </g>
+  </g>
+</svg>

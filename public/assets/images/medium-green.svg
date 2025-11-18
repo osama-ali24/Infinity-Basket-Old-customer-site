@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">
+  <g id="ico_medium" transform="translate(-104 -373)">
+    <rect id="Rectangle_893" data-name="Rectangle 893" width="30" height="30" transform="translate(104 373)" fill="rgba(230,230,230,0)" opacity="0"/>
+    <g id="noun_Laptop_1793655" transform="translate(105.272 374.765)">
+      <g id="noun_Laptop_1793655-2" data-name="noun_Laptop_1793655" transform="translate(-5 -6.32)" opacity="0.7">
+        <path id="Path_238" data-name="Path 238" d="M13.6,22.091H34.4A1.408,1.408,0,0,0,35.8,20.686V7.725A1.408,1.408,0,0,0,34.4,6.32H13.6A1.408,1.408,0,0,0,12.19,7.725V20.686A1.408,1.408,0,0,0,13.6,22.091Zm.156-14.21H34.241V20.53H13.751Z" transform="translate(-4.945)" fill="#0c6d7f"/>
+        <path id="Path_239" data-name="Path 239" d="M30.379,90.461H7.723C6.561,90.461,5,90.146,5,89H33.1C33.1,90.146,31.541,90.461,30.379,90.461Z" transform="translate(0 -56.864)" fill="#0c6d7f"/>
+        <path id="Path_240" data-name="Path 240" d="M31.46,61.973a1.514,1.514,0,0,0-1.48-1.143H8.122a1.514,1.514,0,0,0-1.468,1.143L5,68.477H33.1Zm-17.07,5.255.543-2.557a.528.528,0,0,1,.487-.447h7.263a.528.528,0,0,1,.487.447l.543,2.557Z" transform="translate(0 -37.489)" fill="#0c6d7f"/>
+      </g>
+    </g>
+  </g>
+</svg>

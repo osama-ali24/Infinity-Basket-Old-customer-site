@@ -1,0 +1,324 @@
+.inc {
+  border-radius: 50%;
+  background-color: #e89828;
+  color: white;
+  height: 2.5vw;
+  width: 2.5vw;
+}
+.dec {
+  border-radius: 50%;
+  color: black;
+  height: 2.5vw;
+  width: 2.5vw;
+}
+
+.itemTitle {
+  font-family: 'DMSans-Bold';
+  font-size: 20px;
+  color: #303030;
+}
+
+.itemDesc {
+  font-family: 'DMSans-Bold';
+  font-size: 18px;
+  color: black;
+}
+.delNo {
+  background-color: #e89828 !important;
+  width: 100px;
+  border-radius: 20px !important;
+}
+.delYes {
+  width: 100px;
+  border-radius: 20px !important;
+}
+
+.inStock {
+  font-family: 'DMSans-Medium';
+  font-size: 14px;
+  color: #59cf1f;
+}
+.sideOption {
+  font-family: 'DMSans-Regular';
+  font-size: 12px;
+  color: #979797;
+}
+
+.delete {
+  font-family: 'DMSans-Medium';
+  font-size: 14px;
+  color: #646464;
+  background-color: white;
+}
+
+.outOfStock {
+  font-family: 'DMSans-Medium';
+  font-size: 14px;
+  color: red;
+  text-decoration: line-through;
+}
+.dcp {
+  text-decoration: none !important;
+  margin-left: 20px !important;
+}
+.slideButtonLeftActive {
+  padding-right: 5vh;
+  padding-left: 5vh;
+  /* padding-top: 10px;
+  padding-bottom: 10px; */
+  height: 40px;
+  border-radius: 30px;
+  background-color: #e89828 !important;
+  color: white;
+  width: 47%;
+}
+
+.slideButtonLeft {
+  padding-right: 5vh;
+  padding-left: 3vh;
+  /* padding-top: 10px;
+  padding-bottom: 10px; */
+  height: 40px;
+  border-top-left-radius: 30px;
+  border-bottom-left-radius: 30px;
+  background-color: #f9f9f9;
+  color: #0c6d7f;
+  width: 38%;
+}
+
+.slideButtonRight {
+  padding-right: 1vh;
+  padding-left: 10vh;
+  /* padding-top: 10px;
+  padding-bottom: 10px; */
+  height: 40px;
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 30px;
+  background-color: #f9f9f9;
+  width: 38%;
+  color: #0c6d7f;
+}
+
+.slideButtonRightActive {
+  padding-right: 2vh;
+  padding-left: 3vh;
+  /* padding-top: 10px;
+  padding-bottom: 10px; */
+  height: 40px;
+  border-radius: 30px;
+  background-color: #e89828;
+  width: 30%;
+  color: white;
+  transform: translateX(-22px);
+}
+/* 40vh */
+.btndiv {
+  background-color: #f9f9f9;
+  border-radius: 30px;
+  width: 63%;
+  outline: #f9f9f9;
+}
+@media screen and (max-width: 426px) {
+  .itemTitle {
+    font-size: 16px;
+  }
+
+  .btndiv {
+    background-color: #f9f9f9;
+    border-radius: 30px;
+    width: 100%;
+    outline: #f9f9f9;
+  }
+
+  .slideButtonRight {
+    padding-right: 1vh;
+    /* padding-left: 10vh; */
+    /* padding-top: 10px;
+    padding-bottom: 10px; */
+    height: 40px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    background-color: #f9f9f9;
+    width: 40%;
+    color: #979797;
+  }
+  .slideButtonLeftActive {
+    /* padding-right: 5vh; */
+    /* padding-left: 5vh; */
+    /* padding-top: 10px;
+    padding-bottom: 10px; */
+    height: 40px;
+    border-radius: 30px;
+    background-color: #e89828 !important;
+    color: white;
+    width: 50%;
+  }
+  .slideButtonRightActive {
+    /* padding-right: 2vh; */
+    /* padding-left: 3vh; */
+    /* padding-top: 10px;
+    padding-bottom: 10px; */
+    height: 40px;
+    border-radius: 30px;
+    background-color: #e89828;
+    width: 50%;
+    color: white;
+    transform: translateX(-22px);
+  }
+  .btndivRightAvtive {
+    /* background-color: #e89828; */
+    border-radius: 30px;
+    color: white;
+  }
+  .slideButtonLeft {
+    /* padding-right: 5vh; */
+    /* padding-left: 3vh; */
+    /* padding-top: 10px;
+    padding-bottom: 10px; */
+    height: 40px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    background-color: #f9f9f9;
+    color: #979797;
+    width: 50%;
+  }
+  .count-image-width {
+    width: 30px !important;
+  }
+}
+.btndivRightAvtive {
+  /* background-color: #e89828; */
+  border-radius: 30px;
+  color: white;
+}
+
+.promoBtn {
+  font-family: 'DMSans-Medium';
+  color: #ffffff;
+  background-color: #e89828 !important;
+  border-color: #e89828;
+  font-size: 14px;
+  border-top-right-radius: 30px !important;
+  border-bottom-right-radius: 30px !important;
+}
+
+.inputPromo {
+  border-top-left-radius: 25px !important;
+  border-bottom-left-radius: 25px !important;
+  max-width: 322px !important;
+}
+
+.inputPromoValid {
+  border-top-left-radius: 30px !important;
+  border-bottom-left-radius: 30px !important;
+  background-color: #e89828 !important;
+  color: white !important;
+}
+
+.calText {
+  font-family: 'DMSans-Regular';
+  color: #303030;
+  font-size: 16px;
+}
+
+.total {
+  font-family: 'DMSans-Bold';
+  font-size: 18px;
+  color: #303030;
+}
+.checkout {
+  background-color: #e89828;
+  color: white;
+  height: 40px;
+  /* padding-top: 1vh;
+  padding-bottom: 1vh; */
+  border-radius: 30px;
+}
+
+.delTitle {
+  font-family: 'DMSans-Medium';
+}
+.delAddress {
+  background-color: #e1e1e1 !important;
+  padding-top: 15px !important;
+  padding-bottom: 15px !important;
+  padding-right: 10px !important;
+  padding-left: 10px !important;
+  border-radius: 20px !important;
+  font-family: 'DMSans-Regular' !important;
+}
+.delicon {
+  border-bottom-left-radius: 20px;
+  border-top-left-radius: 20px;
+}
+
+.deltext {
+  border-bottom-right-radius: 20px;
+  border-top-right-radius: 20px;
+}
+#file-upload-image {
+  display: none;
+}
+.image-file div {
+  height: 125px;
+  width: 131px;
+  background: #dedede;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 35px;
+  color: gray;
+  margin-bottom: 5px;
+}
+.count-image-width {
+  width: 40px;
+}
+@media screen and (max-width: 766px) {
+  .onxs {
+    display: none;
+  }
+}
+.close {
+  display: none !important;
+}
+.modal-title {
+  margin-bottom: 0;
+  line-height: 1.5;
+  font-family: 'DMSans-Bold' !important;
+  font-size: 18px !important;
+}
+.modal-body-del {
+  position: relative;
+  flex: 1 1 auto;
+  padding: 1rem;
+  font-family: 'DMSans-Regular' !important;
+  border-bottom: 1px solid white !important;
+}
+
+.model-haed {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 1rem 1rem;
+  border-bottom: 1px solid white !important;
+  border-top-left-radius: calc(0.3rem - 1px);
+  border-top-right-radius: calc(0.3rem - 1px);
+}
+.model-foo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0.75rem;
+  border-top: 1px solid white !important;
+  border-bottom-right-radius: calc(0.3rem - 1px);
+  border-bottom-left-radius: calc(0.3rem - 1px);
+}
+.modal-content {
+  width: 97% !important;
+}
+.delModel {
+  padding-left: 0 !important ;
+  padding-right: 0 !important;
+  margin-right: 0 !important;
+}

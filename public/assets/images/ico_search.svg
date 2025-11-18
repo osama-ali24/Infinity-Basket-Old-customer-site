@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="17.378" height="18" viewBox="0 0 17.378 18">
+  <defs>
+    <clipPath id="clip-path">
+      <rect width="17.378" height="18" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="ico_search" clip-path="url(#clip-path)">
+    <path id="search" d="M18.1,16.4,13.814,11.94a7.265,7.265,0,1,0-5.562,2.6,7.19,7.19,0,0,0,4.164-1.315l4.317,4.489A.948.948,0,1,0,18.1,16.4ZM8.251,1.9A5.372,5.372,0,1,1,2.88,7.267,5.378,5.378,0,0,1,8.251,1.9Z" transform="translate(-0.984)" fill="#646464"/>
+  </g>
+</svg>

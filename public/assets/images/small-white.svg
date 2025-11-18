@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">
+  <g id="ico_small" transform="translate(-35 -373)">
+    <rect id="Rectangle_892" data-name="Rectangle 892" width="30" height="30" transform="translate(35 373)" fill="rgba(255,255,255,0)"/>
+    <g id="noun_mobile_device_2136129" data-name="noun_mobile device_2136129" transform="translate(43 375)">
+      <g id="noun_mobile_device_2136129-2" data-name="noun_mobile device_2136129" transform="translate(-13 -5)">
+        <path id="Path_242" data-name="Path 242" d="M25.564,5H14.984A1.984,1.984,0,0,0,13,6.984v21.16a1.984,1.984,0,0,0,1.984,1.984h10.58a1.984,1.984,0,0,0,1.984-1.984V6.984A1.984,1.984,0,0,0,25.564,5ZM20.882,27.073a.6.6,0,0,1-.357.357.622.622,0,0,1-.5,0,.6.6,0,0,1-.357-.357.622.622,0,0,1,0-.5.76.76,0,0,1,.139-.218.652.652,0,0,1,1.078.218.622.622,0,0,1,0,.5Zm2.7-20.089a.661.661,0,0,1-.661.661h-5.29a.661.661,0,0,1-.661-.661V6.323H23.58Z" transform="translate(0)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

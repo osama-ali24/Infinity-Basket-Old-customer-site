@@ -1,0 +1,26 @@
+.ph4 {
+  font-family: 'DMSans-Bold';
+  font-size: 18px;
+}
+.ph3 {
+  font-family: 'DMSans-Bold';
+  margin-bottom: 18px;
+  font-size: 22px;
+}
+
+.pp {
+  font-family: 'DMSans-Regular';
+  font-size: 16px;
+}
+.ph5 {
+  font-family: 'DMSans-Bold';
+  font-size: 16px;
+}
+li::marker {
+  font-family: 'DMSans-Bold';
+  font-size: 14px;
+}
+.ps {
+  font-family: 'DMSans-Medium';
+  font-size: 16px;
+}

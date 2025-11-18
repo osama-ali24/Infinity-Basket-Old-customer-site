@@ -1,0 +1,86 @@
+.radius {
+  border-radius: 5px !important;
+  width: 18rem !important;
+}
+.DMSans-Light {
+  font-family: 'DMSans-Light', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.DMSans-Medium {
+  font-family: 'DMSans-Medium', sans-serif !important;
+  font-weight: 300 !important;
+  font-size: 24px !important;
+}
+.DMSans-Bold {
+  font-family: 'DMSans-Bold', sans-serif !important;
+  font-weight: 300 !important;
+  font-size: 24px !important;
+}
+
+@media only screen and (min-width: 768px) {
+  .radius {
+    border-radius: 5px !important;
+    width: 14rem !important;
+    height: 31rem !important;
+  }
+}
+
+@media only screen and (min-width: 1024px) {
+  .radius {
+    border-radius: 5px !important;
+    width: 18rem !important;
+    padding: 20px;
+    height: 28rem !important;
+  }
+  .image-size {
+    height: 12rem !important;
+    object-fit: contain !important;
+  }
+}
+/* @media only screen and (max-width: 1639px) {
+  .radius {
+    border-radius: 15px !important;
+    width: 27rem !important;
+    height: 31rem !important;
+  }
+} */
+@media only screen and (max-width: 766px) {
+  .radius {
+    border-radius: 5px !important;
+    width: 16rem !important;
+    height: 30rem !important;
+  }
+}
+@media only screen and (max-width: 574px) {
+  .radius {
+    border-radius: 5px !important;
+    width: 100% !important;
+    padding: 20px;
+    height: 28rem !important;
+  }
+  .image-size {
+    height: 12rem !important;
+    object-fit: contain !important;
+  }
+}
+
+@media only screen and (min-width: 992px) {
+  .radius {
+    border-radius: 5px !important;
+    width: 19rem !important;
+    height: 32rem !important;
+  }
+}
+@media only screen and (min-width: 1200px) {
+  .radius {
+    border-radius: 5px !important;
+    width: 22rem !important;
+    height: 32rem !important;
+  }
+}
+/* .card-img-top {
+  height: 185px;
+  object-fit: contain;
+} */

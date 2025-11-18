@@ -1,0 +1,232 @@
+.fileUploadArea {
+  border-radius: 10px;
+  background-color: #f4f4f4;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.upload {
+  background-color: #e89828 !important;
+  border: 1px solid #e89828 !important;
+  border-radius: 10px !important;
+  padding: 8px 15px 8px 15px;
+  color: white;
+  font: normal normal normal 14px/19px DMSans-Regular !important;
+}
+
+.customRadio {
+  width: 80px;
+  height: 80px;
+  border-radius: 5px;
+}
+
+.your-order {
+  background-color: #f4f4f4;
+  border-radius: 10px;
+}
+
+.item-quantity {
+  font-family: "DMSans-Medium";
+  color: #979797;
+  font-size: 12px;
+}
+
+.item-size {
+  font-family: "DMSans-Bold";
+  color: #303030;
+  font-size: 12px;
+}
+
+.chargers {
+  font-family: "DMSans-Regular";
+  font-size: 14px;
+  color: #303030;
+  letter-spacing: 1px;
+}
+.charges-value {
+  font-family: "DMSans-Regular";
+  color: #303030;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.order-total-text {
+  font-family: "DMSans-Medium";
+  color: #303030;
+  font-size: 14px;
+}
+
+.order-total-value {
+  /* font-family: "DMSans-Medium"; */
+  color: #303030;
+  font-size: 18px;
+}
+
+.quantity {
+  border-radius: 20px;
+  background-color: red;
+}
+.mc-text {
+  color: #fb9200;
+  font-size: 18px;
+}
+.mc-exp {
+  color: #8e8e8e;
+  font-size: 18px;
+}
+
+.confirm-pu {
+  font-family: "DMSans-Regular";
+  color: #ffffff;
+  font-size: 12px;
+  /* font: normal normal normal 14px/19px DMSans-Regular; */
+}
+
+.adress-label {
+  font-family: "DMSans-Medium";
+  font-size: 12px;
+  color: #303030;
+}
+
+.title {
+  font-family: "DMSans-Bold";
+  color: #303030;
+  font-size: 24px;
+}
+.pickupInst {
+  font-family: "DMSans-Regular";
+  color: #979797;
+  font-size: 12px;
+}
+
+.addItems {
+  background-color: white;
+  font-family: "DMSans-Regular";
+  color: #ff8c00;
+  font-size: 12px;
+}
+
+.removeItem {
+  background-color: white;
+  font-family: "DMSans-Regular";
+  color: red;
+  font-size: 12px;
+}
+.activesize {
+  background-color: darkgreen !important;
+  color: white;
+  display: flex;
+  justify-content: center;
+  cursor: pointer !important;
+}
+.noActivesize {
+  background-color: white;
+  display: flex;
+  color: black;
+  justify-content: center;
+  cursor: pointer !important;
+}
+.sizeBorder {
+  border: 1px solid lightgray;
+  border-radius: 10px;
+  cursor: pointer !important;
+}
+
+.itemSize {
+  width: 8vh !important;
+  height: 10vh !important;
+  border-radius: 5px;
+}
+@media screen and (max-width: 424px) {
+  .itemSize {
+    width: 5vh !important;
+    /* height: 13vh !important; */
+    border-radius: 40px;
+  }
+}
+@media screen and (max-width: 459px) and (min-width: 425px) {
+  .itemSize {
+    width: 6vh !important;
+    /* height: 13vh !important; */
+    border-radius: 40px;
+  }
+}
+@media screen and (max-width: 501px) and (min-width: 460px) {
+  .itemSize {
+    width: 7vh !important;
+    /* height: 13vh !important; */
+    border-radius: 40px;
+  }
+}
+
+@media screen and (max-width: 767px) and (min-width: 502px) {
+  .itemSize {
+    width: 8vh !important;
+    /* height: 12vh !important; */
+    border-radius: 5px;
+  }
+}
+
+@media screen and (max-width: 991px) and (min-width: 768px) {
+  .itemSize {
+    width: 11vh !important;
+    /* height: 12vh !important; */
+    border-radius: 5px;
+  }
+}
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+  .itemSize {
+    width: 7vh !important;
+    height: 12vh !important;
+    border-radius: 5px;
+  }
+}
+
+@media screen and (min-width: 1200px) and (max-width: 1439px) {
+  .itemSize {
+    width: 9vh !important;
+    /* height: 12vh !important; */
+    border-radius: 5px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .itemSize {
+    width: 7vh !important;
+    /* height: 12vh !important; */
+    border-radius: 5px;
+  }
+}
+
+@media screen and (min-width: 2560px) {
+  .itemSize {
+    width: 4.3vh !important;
+    height: 6vh !important;
+    border-radius: 5px;
+  }
+}
+
+.pinfo {
+  border: 2px solid #e89828;
+  border-radius: 20px;
+  background-color: white;
+}
+
+.addCard {
+  background-color: #f9f9f9;
+  border-radius: 30px;
+  margin-left: 20px;
+  border: 1px solid #e1e1e1;
+}
+
+.addPay {
+  background-color: #e89828 !important;
+  color: white !important;
+  margin-top: 20px;
+  border-radius: 20px !important;
+  padding-left: 5vw !important;
+  padding-right: 5vw !important;
+  margin-bottom: 20px;
+}

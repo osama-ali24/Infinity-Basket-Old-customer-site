@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">
+  <g id="ico_large" transform="translate(-173 -373)">
+    <rect id="Rectangle_894" data-name="Rectangle 894" width="30" height="30" transform="translate(173 373)" fill="rgba(239,239,239,0)" opacity="0"/>
+    <g id="noun_Box_3396628" transform="translate(173.591 376.331)">
+      <g id="noun_Box_3396628-2" data-name="noun_Box_3396628" transform="translate(-13 -19)">
+        <g id="Group_1933" data-name="Group 1933" transform="translate(13 19)">
+          <path id="Path_1057" data-name="Path 1057" d="M39.677,24.643V42.6H14.539V24.643H13V19H41.216v5.643ZM16.591,35.93v1.026h6.156V35.93Zm0,2.052v1.026h6.156V37.982Zm0,2.052V41.06h6.156V40.034ZM14.539,20.539V23.1H39.677V20.539Z" transform="translate(-13 -19)" fill="#fff" fill-rule="evenodd"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

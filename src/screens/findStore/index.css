@@ -1,0 +1,125 @@
+.content_wrapper {
+  display: flex;
+  height: 100%;
+}
+
+.map_wrapper {
+  flex: 1;
+  height: 100%;
+  width: 100%;
+}
+
+.stores_listing_container {
+  padding: 0px 20px;
+  height: 100%;
+  min-width: 330px;
+}
+.find_store_container {
+  height: 80vh;
+}
+
+.stores_listing_title {
+  font-size: 28px;
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+.store_card {
+  max-width: 330px;
+  width: 100%;
+  height: 200px;
+  cursor: pointer;
+  position: relative;
+}
+
+.store_card_imgs {
+  border-radius: 6px 6px 0px 0px;
+  position: relative;
+  width: 100%;
+  height: 75%;
+}
+.store_card_description {
+  width: 100%;
+  height: 25%;
+  background-color: white;
+  border-radius: 0px 0px 6px 6px;
+  border: 1px solid #ededed;
+}
+.store_card_big_img {
+  border-radius: 6px 6px 0px 0px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.store_card_mini_img {
+  position: absolute;
+  bottom: 5px;
+  left: 5%;
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  background-color: white;
+}
+.store_card .description1 {
+  padding: 0 5px;
+  margin-top: 2px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.store_card .description1 span:first-child {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0c6d7f;
+}
+
+.store_card .description1 span:last-child {
+  font-size: 12px;
+}
+
+.store_card .description2 {
+  display: flex;
+  padding: 0 5px;
+  font-size: 10px;
+  color: #646464;
+  align-items: center;
+  justify-content: space-between;
+}
+.map_container {
+  width: 100%;
+  height: 100%;
+}
+.stores_div {
+  height: calc(100% - 75px);
+  overflow-y: scroll;
+  margin-top: 20px;
+}
+
+.stores_listing_wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stores_div::-webkit-scrollbar {
+  display: none;
+}
+
+@media screen and (max-width: 600px) {
+  .content_wrapper {
+    flex-direction: column;
+  }
+  .find_store_container {
+    height: fit-content;
+  }
+  .stores_listing_container {
+    height: 70vh;
+    padding-bottom: 20px;
+  }
+
+  .store_card {
+    max-width: 90%;
+  }
+}

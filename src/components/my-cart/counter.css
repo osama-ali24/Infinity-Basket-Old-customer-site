@@ -1,0 +1,31 @@
+.counter-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.counter_btn {
+  background-color: white;
+  height: 30px;
+  width: 30px;
+  border: 1px solid #e89828 !important;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+.counter_btn svg {
+  fill: #e89828;
+}
+
+.counter_btn_second {
+  background-color: #e89828 !important;
+}
+.counter_btn_second svg {
+  fill: white;
+}
+
+@media screen and (max-width: 426px) {
+  .counter-wrapper {
+    margin-left: 25px;
+  }
+}

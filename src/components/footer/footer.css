@@ -1,0 +1,50 @@
+.bg-balck {
+  background-color: #0c6d7f;
+}
+
+.DMSans-Regular {
+  font: normal normal normal 12px/24px Roboto;
+}
+
+.mainCon {
+  background-color: #232323;
+}
+
+.footTex {
+  font-family: 'DMSans-Regular';
+  color: #ffffff !important;
+  opacity: 0.8 !important;
+  font-size: 13px;
+}
+.jj {
+}
+.cr {
+  color: #ffffff;
+  font-family: 'DMSans-Light';
+  display: flex;
+  justify-content: center;
+  padding-left: 0% !important;
+}
+.bg-app-green {
+  background-color: #0C6D7F;
+}
+.crpay {
+  display: flex;
+  justify-content: flex-end;
+
+  margin-left: auto;
+}
+
+.crpay img {
+  padding-left: 80%;
+}
+
+.footerTitle {
+  font-size: 16px;
+  font-family: 'DMSans-Bold';
+}
+.footer-link {
+  background-color: #232323;
+  padding: 0;
+  font-size: 12px;
+}
